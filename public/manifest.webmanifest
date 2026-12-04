@@ -1,0 +1,11 @@
+{
+  "name": "Waroeng Tops",
+  "short_name": "Waroeng",
+  "description": "Daftar harga dan pengelolaan produk waroeng.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#176b48",
+  "lang": "id",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
